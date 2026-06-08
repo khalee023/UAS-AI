@@ -27,7 +27,7 @@ class AuthController extends Controller
             $role = Auth::user()->role_akses;
             if ($role === 'Admin_Daerah') return redirect()->route('daerah.demand.create');
             if ($role === 'Admin_Pusat') return redirect()->route('pusat.stok.index');
-            if ($role === 'Tim_SAR') return redirect()->route('sar.rute.index');
+            if ($role === 'Tim_SAR') return redirect()->route('sar.dashboard');
             if ($role === 'Koordinator') return redirect()->route('koordinator.dashboard');
             
             return redirect('/');
